@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " T ",
+    "ICI",
+    " G "
+  ],
+  "key": {
+    "T": "minecraft:tripwire_hook",
+    "I": "minecraft:iron_nugget",
+    "C": "minecraft:charcoal",
+    "G": "minecraft:gunpowder"
+  },
+  "result": {
+    "id": "strikeforce:smoke_grenade",
+    "count": 2
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:doors",
+    "#minecraft:trapdoors",
+    "#minecraft:fences",
+    "#minecraft:fence_gates",
+    "#minecraft:all_signs",
+    "#minecraft:climbable",
+    "#minecraft:wooden_buttons",
+    "#minecraft:wooden_pressure_plates",
+    "minecraft:iron_bars",
+    "minecraft:chain"
+  ]
+}

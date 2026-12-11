@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:base_stone_overworld",
+    "#minecraft:base_stone_nether",
+    "#minecraft:stone_bricks",
+    "#minecraft:slabs",
+    "#minecraft:stairs",
+    "#minecraft:walls",
+    "minecraft:sandstone",
+    "minecraft:red_sandstone",
+    "minecraft:bricks",
+    "minecraft:mud_bricks",
+    "minecraft:netherrack",
+    "minecraft:quartz_block"
+  ]
+}

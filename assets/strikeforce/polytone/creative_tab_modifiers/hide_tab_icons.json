@@ -1,0 +1,17 @@
+{
+  "targets": ["minecraft:search"],
+  "removals": [
+    {
+      "type": "items_match",
+      "items": [
+        "strikeforce:icon_rifle",
+        "strikeforce:icon_smg",
+        "strikeforce:icon_pistol",
+        "strikeforce:icon_shotgun",
+        "strikeforce:icon_sniper",
+        "strikeforce:icon_mg",
+        "strikeforce:icon_ammo"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "III",
+    "GCG",
+    "III"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "G": "minecraft:gunpowder",
+    "C": "minecraft:chest"
+  },
+  "result": {
+    "id": "strikeforce:ammo_box",
+    "count": 1
+  }
+}

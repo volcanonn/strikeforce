@@ -1,0 +1,16 @@
+{
+  "title": "itemGroup.strikeforce.gear",
+  "icon": "strikeforce:bulletproof_vest",
+  "items": [
+    "strikeforce:gun_workbench",
+    "strikeforce:ammo_box",
+    "strikeforce:bulletproof_vest",
+    "strikeforce:armor_plate",
+    "strikeforce:nvg_goggles",
+    "strikeforce:frag_grenade",
+    "strikeforce:stun_grenade",
+    "strikeforce:smoke_grenade",
+    "strikeforce:decoy_grenade",
+    "strikeforce:molotov"
+  ]
+}

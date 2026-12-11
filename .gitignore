@@ -1,0 +1,16 @@
+# Build artifacts & local SDK cache
+/target/
+/.horizon/
+
+# User-supplied gunpack assets (never commit third-party copyrighted archives)
+/gunpacks/
+*.jar
+*.zip
+
+# Local runtime configs
+/config/
+
+# Editor & OS files
+.DS_Store
+*.swp
+*~

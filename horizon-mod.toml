@@ -1,0 +1,35 @@
+id = "strikeforce"
+name = "Minecraft: Strike Force"
+version = "0.2.0"
+description = "Tactical firearms, physical ballistics, throwables, and Blockbench-native / TaC-compatible weapon engine for Horizon."
+authors = ["volca"]
+license = "MIT"
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+
+[native]
+game = "26.3"
+horizon = "11cd4438f756aa5ed1fb90802dfde0cf7a9e38be"
+mixins = "e59da9094f0c2fdda6c627fe9eff22dec6a906f0"
+
+[[native.mixin]]
+id = "hand_drawn"
+target = "horizon_mod_render::render::hand_drawn"
+kind = "HEAD"
+helper = "src/mixins/hand_drawn.rs"
+bindings = [{ name = "hand", ty = "&mut HandDrawn<'_>", value = "hand" }]
+
+[[native.mixin]]
+id = "render_needs"
+target = "horizon_mod_render::render::render_needs"
+kind = "HEAD"
+helper = "src/mixins/render_needs.rs"
+bindings = [{ name = "needs", ty = "&mut RenderNeeds", value = "needs" }]
+
+[[native.mixin]]
+id = "world_drawn"
+target = "horizon_mod_render::render::world_drawn"
+kind = "HEAD"
+helper = "src/mixins/world_drawn.rs"
+bindings = [{ name = "world", ty = "&mut WorldDrawn<'_>", value = "world" }]

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " T ",
+    "IGI",
+    " I "
+  ],
+  "key": {
+    "T": "minecraft:tripwire_hook",
+    "I": "minecraft:iron_ingot",
+    "G": "minecraft:gunpowder"
+  },
+  "result": {
+    "id": "strikeforce:frag_grenade",
+    "count": 2
+  }
+}

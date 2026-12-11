@@ -1,0 +1,29 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:leaves",
+    "#minecraft:wool",
+    "#minecraft:wool_carpets",
+    "#minecraft:banners",
+    "#minecraft:beds",
+    "#minecraft:snow",
+    "#minecraft:flowers",
+    "#minecraft:tall_flowers",
+    "#minecraft:saplings",
+    "#minecraft:crops",
+    "#minecraft:replaceable_by_trees",
+    "minecraft:hay_block",
+    "minecraft:moss_block",
+    "minecraft:scaffolding",
+    "minecraft:cobweb",
+    "minecraft:cactus",
+    "minecraft:melon",
+    "minecraft:pumpkin",
+    "minecraft:carved_pumpkin",
+    "minecraft:bamboo",
+    "minecraft:sponge",
+    "minecraft:wet_sponge",
+    "minecraft:slime_block",
+    "minecraft:honey_block"
+  ]
+}

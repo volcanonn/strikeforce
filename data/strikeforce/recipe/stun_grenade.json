@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " T ",
+    "LDL",
+    " G "
+  ],
+  "key": {
+    "T": "minecraft:tripwire_hook",
+    "L": "minecraft:iron_nugget",
+    "D": "minecraft:glowstone_dust",
+    "G": "minecraft:gunpowder"
+  },
+  "result": {
+    "id": "strikeforce:stun_grenade",
+    "count": 2
+  }
+}

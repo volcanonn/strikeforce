@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "strikeforce:block/ammo_box_top",
+    "bottom": "strikeforce:block/ammo_box_top",
+    "side": "strikeforce:block/ammo_box_side"
+  }
+}

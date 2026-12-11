@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " T ",
+    "IRI",
+    " G "
+  ],
+  "key": {
+    "T": "minecraft:tripwire_hook",
+    "I": "minecraft:iron_nugget",
+    "R": "minecraft:redstone",
+    "G": "minecraft:gunpowder"
+  },
+  "result": {
+    "id": "strikeforce:decoy_grenade",
+    "count": 2
+  }
+}

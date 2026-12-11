@@ -1,0 +1,6 @@
+{
+  "template": "minecraft:smithing_table",
+  "properties": {
+    "hardness": 2.5
+  }
+}

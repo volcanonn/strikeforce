@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "EIE",
+    "RHR",
+    "GGG"
+  ],
+  "key": {
+    "E": "minecraft:emerald",
+    "I": "minecraft:iron_ingot",
+    "R": "minecraft:redstone",
+    "H": "minecraft:iron_helmet",
+    "G": "minecraft:glass_pane"
+  },
+  "result": {
+    "id": "strikeforce:nvg_goggles",
+    "count": 1
+  }
+}

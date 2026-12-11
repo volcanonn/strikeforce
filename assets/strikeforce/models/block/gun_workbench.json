@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "strikeforce:block/gun_workbench_top",
+    "bottom": "strikeforce:block/gun_workbench_top",
+    "side": "strikeforce:block/gun_workbench_side"
+  }
+}

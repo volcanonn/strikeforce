@@ -1,0 +1,24 @@
+[package]
+name = "mod-strikeforce"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+publish = false
+
+[dependencies]
+# Pinned Horizon SDK API crate; replaced by the launcher against the exact installed build.
+horizon-mod-api = { path = ".horizon/sdk/api/crates/horizon-mod-api" }
+
+# Minimal, pure-Rust dependencies aligned with Horizon's SDK lockfile.
+alsa = "=0.9.1"
+bitflags = "=2.13.2"
+byteorder = "=1.5.0"
+crc32fast = "=1.5.2"
+fdeflate = "=0.3.7"
+flate2 = "=1.1.10"
+glam = "=0.30.10"
+lewton = "=0.10.2"
+libc = "=0.2.190"
+png = "=0.18.1"
+zip = { version = "=0.6.6", default-features = false, features = ["deflate"] }
+zlib-rs = "=0.6.8"
