@@ -1,16 +1,35 @@
 # Build artifacts & local SDK cache
 /target/
 /.horizon/
+*.so
+*.dylib
+*.dll
+*.wasm
+*.hmod
 
 # User-supplied gunpack assets (never commit third-party copyrighted archives)
 /gunpacks/
 *.jar
 *.zip
+*.7z
+*.tar.gz
 
-# Local runtime configs
+# Local runtime configs & logs
 /config/
+/logs/
+/crash-reports/
+/screenshots/
+*.log
+*.tmp
+*.bak
 
 # Editor & OS files
+.vscode/
+.idea/
+.zed/
+*.iml
 .DS_Store
+Thumbs.db
+desktop.ini
 *.swp
 *~
